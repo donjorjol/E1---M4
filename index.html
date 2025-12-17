@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gestor de Inventario de Biblioteca</title>
+  <style>
+    body {
+      font-family: 'Georgia', 'Times New Roman', serif;
+      max-width: 800px;
+      margin: 40px auto;
+      padding: 20px;
+      background-color: #f5f0e6;
+      color: #3c2f2f;
+      line-height: 1.6;
+    }
+
+    h1 {
+      text-align: center;
+      font-size: 2.8rem;
+      color: #8b4513;
+      margin-bottom: 20px;
+      position: relative;
+      font-weight: normal;
+      letter-spacing: 2px;
+    }
+
+    /* Línea decorativa debajo del título */
+    h1::after {
+      content: '';
+      display: block;
+      width: 120px;
+      height: 3px;
+      background-color: #d2691e;
+      margin: 20px auto;
+      border-radius: 2px;
+    }
+
+    p {
+      font-size: 1.15rem;
+      text-align: center;
+      color: #5c4033;
+      margin: 20px auto;
+      max-width: 700px;
+      padding: 0 20px;
+    }
+
+    /* Primer párrafo mas bonito */
+    p:first-of-type {
+      font-style: italic;
+      color: #6b4e31;
+      font-size: 1.25rem;
+    }
+
+    button {
+      display: block;
+      margin: 40px auto;
+      padding: 14px 32px;
+      font-size: 1.2rem;
+      background-color: #8b4513;
+      color: white;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+      transition: all 0.3s ease;
+      font-family: 'Arial', sans-serif;
+      letter-spacing: 1px;
+    }
+
+    button:hover {
+      background-color: #a0522d;
+      transform: translateY(-2px);
+      box-shadow: 0 6px 15px rgba(0, 0, 0, 0.2);
+    }
+
+    /* Pequeño detalle: icono de libro más grande */
+    h1::before {
+      content: '📚';
+      display: block;
+      font-size: 4rem;
+      margin-bottom: 10px;
+    }
+  </style>
+</head>
+
+<body>
+  <h1>Gestor de Inventario de Biblioteca 📚</h1>
+  <p>Haz clic en el botón para comenzar a cargar los libros en el inventario.</p>
+  <p>Los datos se ingresan mediante ventanas emergentes y el resultado final se muestra en la consola del navegador.</p>
+
+  <button id="btnIniciar">Iniciar Carga de Libros</button>
+
+  <!-- Enlazamos el archivo JavaScript externo -->
+  <script src="./assets/js/index.js"></script>
+</body>
+
+</html>
